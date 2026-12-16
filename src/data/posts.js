@@ -1,0 +1,51 @@
+export const initialPosts = [
+  {
+    id: 1,
+    author: "Hoàng Gia Bảo",
+    time: "08:15",
+    content: "Hôm nay bắt đầu hành trình học React với Vite!",
+    likes: 4,
+  },
+  {
+    id: 2,
+    author: "Nguyễn Thảo Vy",
+    time: "09:05",
+    content: "Mình vừa tách giao diện thành các Component đầu tiên.",
+    likes: 7,
+  },
+  {
+    id: 3,
+    author: "Trần Đức Anh",
+    time: "10:10",
+    content: "Truyền dữ liệu qua Props giúp tái sử dụng giao diện rất gọn.",
+    likes: 3,
+  },
+  {
+    id: 4,
+    author: "Lê Ngọc Hân",
+    time: "11:25",
+    content: "Khi State thay đổi, React tự động cập nhật lại giao diện.",
+    likes: 9,
+  },
+  {
+    id: 5,
+    author: "Phạm Quang Minh",
+    time: "13:40",
+    content: "Cùng nhau hoàn thiện ứng dụng Letters Social Mini nào!",
+    likes: 5,
+  },
+  {
+    id: 6,
+    author: "Đỗ Khánh Linh",
+    time: "14:30",
+    content: "Đã hiểu rõ vòng đời mount, unmount và cleanup trong useEffect.",
+    likes: 6,
+  },
+  {
+    id: 7,
+    author: "Vũ Tuấn Kiệt",
+    time: "15:15",
+    content: "Sẵn sàng cho buổi học tiếp theo về Form và đăng bài mới!",
+    likes: 8,
+  },
+];
